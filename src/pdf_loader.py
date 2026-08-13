@@ -1,0 +1,30 @@
+# src/pdf_loader.py
+
+from pypdf import PdfReader
+
+
+def load_pdf(pdf_path):
+    """
+    Read a PDF and return text page by page.
+
+    Returns:
+        list of dictionaries
+    """
+
+    reader = PdfReader(pdf_path)
+
+    pages = []
+
+    for page_number, page in enumerate(reader.pages, start=1):
+
+        text = page.extract_text()
+
+        if text is None:
+            text = ""
+
+        pages.append({
+            "page": page_number,
+            "text": text
+        })
+
+    return pages
