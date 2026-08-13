@@ -10,7 +10,7 @@ Built without LangChain, LlamaIndex, or other RAG frameworks.
 
 ## 🚀 Demo
 
-🔗 Live Demo: [Add your Streamlit URL here]
+🔗 Live Demo: [https://pdf-rag-assistant-ai.streamlit.app]
 
 ---
 
